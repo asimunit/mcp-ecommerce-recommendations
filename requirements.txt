@@ -1,0 +1,40 @@
+# Core MCP and FastAPI
+mcp==1.0.0
+fastapi
+uvicorn==0.24.0
+pydantic
+python-multipart==0.0.6
+
+# Database connectors
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Search and Vector databases
+elasticsearch==8.11.1
+faiss-cpu==1.7.4
+numpy==1.24.3
+
+# AI and Embeddings
+google-generativeai==0.3.2
+sentence-transformers==2.2.2
+transformers==4.36.2
+torch==2.1.2
+
+# UI and Web
+streamlit==1.28.2
+plotly==5.17.0
+pandas==2.1.4
+
+# Utilities
+python-dotenv==1.0.0
+loguru==0.7.2
+httpx
+aiofiles==23.2.0
+asyncio-mqtt==0.13.0
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
